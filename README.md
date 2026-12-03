@@ -1,5 +1,7 @@
 # calibration-due-tracker-graphql
 
+[![ci](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/calibration-due-tracker-graphql/actions/workflows/ci.yml)
+
 Measuring equipment must be calibrated at set intervals, and a missed due date is easy to miss in a spreadsheet. This project is a GraphQL port of the Python tool `calibration-due-tracker`. It keeps an equipment register and an optional calibration history in one JSON store. Queries compute each due date with per-asset grace days, list what is overdue, in grace, or due soon, and check the register for bad dates, duplicates, and failed calibrations that stay in service. The interface is `schema.graphql`. The resolvers run on Node 22 with one dependency, `graphql`.
 
 ## Quick start
