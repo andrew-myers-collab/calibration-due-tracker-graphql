@@ -1,0 +1,113 @@
+{
+  "exit_code": 0,
+  "output": {
+    "from": "2026-01-01",
+    "to": "2026-12-31",
+    "items": [
+      {
+        "asset_id": "DEMO-CAL-005",
+        "due": "2026-02-10",
+        "status": "OVERDUE",
+        "location": "Line 1",
+        "owner": "Maintenance Lead",
+        "description": "Torque wrench 50 Nm"
+      },
+      {
+        "asset_id": "DEMO-CAL-009",
+        "due": "2026-02-25",
+        "status": "IN_GRACE",
+        "location": "Lab B",
+        "owner": "Production Lead",
+        "description": "Pin gauge set"
+      },
+      {
+        "asset_id": "DEMO-CAL-003",
+        "due": "2026-02-27",
+        "status": "OVERDUE",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Pressure gauge 10 bar"
+      },
+      {
+        "asset_id": "DEMO-CAL-010",
+        "due": "2026-02-28",
+        "status": "IN_GRACE",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Gauge block set"
+      },
+      {
+        "asset_id": "DEMO-CAL-012",
+        "due": "2026-03-01",
+        "status": "DUE_SOON",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Surface plate 400 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-001",
+        "due": "2026-03-15",
+        "status": "OK",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Digital caliper 150 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-013",
+        "due": "2026-03-30",
+        "status": "OK",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Thread ring gauge"
+      },
+      {
+        "asset_id": "DEMO-CAL-006",
+        "due": "2026-06-15",
+        "status": "OK",
+        "location": "Lab B",
+        "owner": "QA Lab Lead",
+        "description": "Dial indicator 10 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-007",
+        "due": "2026-07-01",
+        "status": "OK",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Thermometer probe"
+      },
+      {
+        "asset_id": "DEMO-CAL-002",
+        "due": "2026-10-01",
+        "status": "OK",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Micrometer 25 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-022",
+        "due": "2026-10-10",
+        "status": "OK",
+        "location": "Line 1",
+        "owner": "Maintenance Lead",
+        "description": "Torque screwdriver"
+      },
+      {
+        "asset_id": "DEMO-CAL-021",
+        "due": "2026-11-05",
+        "status": "OK",
+        "location": "Lab B",
+        "owner": "QA Lab Lead",
+        "description": "Humidity meter"
+      },
+      {
+        "asset_id": "DEMO-CAL-011",
+        "due": "2026-11-20",
+        "status": "OK",
+        "location": "Lab B",
+        "owner": "QA Lab Lead",
+        "description": "Hardness tester block"
+      }
+    ]
+  }
+}

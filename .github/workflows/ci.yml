@@ -1,0 +1,33 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: ["20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install
+        run: npm ci
+      - name: Tests
+        run: node --test
+      - name: Demo
+        # The demo exits 1 by design (the seed has OVERDUE assets). Assert exactly 1.
+        shell: bash
+        run: |
+          set +e
+          npm run demo
+          code=$?
+          echo "demo exit code: $code"
+          test "$code" -eq 1

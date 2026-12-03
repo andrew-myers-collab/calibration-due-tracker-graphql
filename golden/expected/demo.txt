@@ -1,0 +1,29 @@
+Checked 24 assets: 10 ERROR, 8 WARN
+register.csv:1: CAL012 WARN DEMO-CAL-001: DUE_SOON: due 2026-03-15 in 14 days
+register.csv:3: CAL010 ERROR DEMO-CAL-003: OVERDUE: due 2026-02-27, grace ended 2026-02-27
+register.csv:4: CAL010 ERROR DEMO-CAL-004: OVERDUE: due 2025-12-01, grace ended 2025-12-01
+register.csv:5: CAL010 ERROR DEMO-CAL-005: OVERDUE: due 2026-02-10, grace ended 2026-02-20
+register.csv:8: CAL041 WARN DEMO-CAL-008: register last_cal_date 2025-01-10 differs from latest history date 2025-04-10
+register.csv:9: CAL011 WARN DEMO-CAL-009: IN_GRACE: due 2026-02-25, grace ends 2026-03-07
+register.csv:10: CAL011 WARN DEMO-CAL-010: IN_GRACE: due 2026-02-28, grace ends 2026-03-07
+register.csv:11: CAL040 ERROR DEMO-CAL-011: no history row for this asset
+register.csv:12: CAL012 WARN DEMO-CAL-012: DUE_SOON: due 2026-03-01 in 0 days
+register.csv:13: CAL012 WARN DEMO-CAL-013: DUE_SOON: due 2026-03-30 in 29 days
+register.csv:14: CAL020 ERROR DEMO-CAL-014: failed calibration, asset in service, impact_ref is empty
+register.csv:16: CAL002 ERROR DEMO-CAL-016: last_cal_date: month must be in 1..12, not 13
+register.csv:17: CAL004 ERROR DEMO-CAL-017: last_cal_date 2026-04-10 is after today 2026-03-01
+register.csv:20: CAL030 WARN DEMO-CAL-020: retired, but last calibrated 2025-12-01 within the last 12 months; confirm intent
+register.csv:21: CAL021 WARN DEMO-CAL-021: certificate_ref is empty
+register.csv:22: CAL013 ERROR DEMO-CAL-022: next_due_date 2026-11-10 differs from computed 2026-10-10
+register.csv:24: CAL003 ERROR DEMO-CAL-007: duplicate asset_id
+history.csv:57: CAL042 ERROR DEMO-CAL-099: history row for an asset_id that is not in the register
+
+Calibration due (window 30 days, today 2026-03-01)
+  OVERDUE   DEMO-CAL-004  due 2025-12-01  -90 days  grace 0   QA Lab Lead
+  OVERDUE   DEMO-CAL-005  due 2026-02-10  -19 days  grace 10  Maintenance Lead
+  OVERDUE   DEMO-CAL-003  due 2026-02-27   -2 days  grace 0   Production Lead
+  IN_GRACE  DEMO-CAL-009  due 2026-02-25   -4 days  grace 10  Production Lead
+  IN_GRACE  DEMO-CAL-010  due 2026-02-28   -1 days  grace 7   QA Lab Lead
+  DUE_SOON  DEMO-CAL-012  due 2026-03-01    0 days  grace 0   QA Lab Lead
+  DUE_SOON  DEMO-CAL-001  due 2026-03-15   14 days  grace 0   QA Lab Lead
+  DUE_SOON  DEMO-CAL-013  due 2026-03-30   29 days  grace 0   Production Lead

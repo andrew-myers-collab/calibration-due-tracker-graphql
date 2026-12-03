@@ -1,0 +1,10 @@
+query Check($today: String, $window: Int) {
+  check(today: $today, window: $window) {
+    today
+    checked
+    errors
+    warnings
+    findings { file row id severity assetId message }
+    exitCode
+  }
+}

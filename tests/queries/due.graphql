@@ -1,0 +1,9 @@
+query Due($today: String, $window: Int) {
+  due(today: $today, window: $window) {
+    today
+    windowDays
+    counts { overdue inGrace dueSoon ok outOfService retired }
+    items { assetId status due daysToDue graceDays graceEnd owner description }
+    exitCode
+  }
+}

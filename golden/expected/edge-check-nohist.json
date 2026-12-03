@@ -1,0 +1,107 @@
+{
+  "exit_code": 1,
+  "output": {
+    "today": "2026-03-01",
+    "checked": 14,
+    "errors": 8,
+    "warnings": 4,
+    "findings": [
+      {
+        "file": "edge-register.csv",
+        "row": 1,
+        "id": "CAL010",
+        "severity": "ERROR",
+        "asset_id": "EDGE-001",
+        "message": "OVERDUE: due 2025-02-28, grace ended 2025-02-28"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 2,
+        "id": "CAL011",
+        "severity": "WARN",
+        "asset_id": "EDGE-002",
+        "message": "IN_GRACE: due 2026-02-28, grace ends 2026-03-05"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 3,
+        "id": "CAL001",
+        "severity": "ERROR",
+        "asset_id": "EDGE-003",
+        "message": "required field missing: owner"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 4,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "EDGE-004",
+        "message": "interval_months '61' is not 1-60"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 5,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "EDGE-005",
+        "message": "last_cal_date: day 30 must be in range 1..28 for month 2 in year 2025"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 6,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "EDGE-006",
+        "message": "grace_days '99' is not 0-60; last_result 'maybe' is not allowed; status 'parked' is not allowed"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 8,
+        "id": "CAL021",
+        "severity": "WARN",
+        "asset_id": "EDGE-008",
+        "message": "certificate_ref is empty"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 10,
+        "id": "CAL012",
+        "severity": "WARN",
+        "asset_id": "EDGE-010",
+        "message": "DUE_SOON: due 2026-03-28 in 27 days"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 11,
+        "id": "CAL011",
+        "severity": "WARN",
+        "asset_id": "EDGE-011",
+        "message": "IN_GRACE: due 2026-02-14, grace ends 2026-03-01"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 12,
+        "id": "CAL001",
+        "severity": "ERROR",
+        "asset_id": "",
+        "message": "required field missing: asset_id"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 13,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "EDGE-013",
+        "message": "last_cal_date: date out of range '1899-12-31'"
+      },
+      {
+        "file": "edge-register.csv",
+        "row": 14,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "EDGE-014",
+        "message": "last_cal_date: bad date '2025/05/01'"
+      }
+    ]
+  }
+}

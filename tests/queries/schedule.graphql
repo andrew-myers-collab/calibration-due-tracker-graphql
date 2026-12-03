@@ -1,0 +1,8 @@
+query Schedule($today: String, $month: String, $from: String, $to: String) {
+  schedule(today: $today, month: $month, from: $from, to: $to) {
+    from
+    to
+    items { assetId due status location owner description }
+    exitCode
+  }
+}

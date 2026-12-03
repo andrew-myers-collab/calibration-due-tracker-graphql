@@ -1,0 +1,57 @@
+{
+  "exit_code": 1,
+  "output": {
+    "today": "2026-03-01",
+    "window_days": 30,
+    "counts": {
+      "OVERDUE": 1,
+      "IN_GRACE": 2,
+      "DUE_SOON": 1,
+      "OK": 1,
+      "out_of_service": 1,
+      "retired": 1
+    },
+    "items": [
+      {
+        "asset_id": "EDGE-001",
+        "status": "OVERDUE",
+        "due": "2025-02-28",
+        "days_to_due": -366,
+        "grace_days": 0,
+        "grace_end": "2025-02-28",
+        "owner": "QA Lab Lead",
+        "description": "Leap day caliper"
+      },
+      {
+        "asset_id": "EDGE-011",
+        "status": "IN_GRACE",
+        "due": "2026-02-14",
+        "days_to_due": -15,
+        "grace_days": 15,
+        "grace_end": "2026-03-01",
+        "owner": "Production Lead",
+        "description": "Grace last day"
+      },
+      {
+        "asset_id": "EDGE-002",
+        "status": "IN_GRACE",
+        "due": "2026-02-28",
+        "days_to_due": -1,
+        "grace_days": 5,
+        "grace_end": "2026-03-05",
+        "owner": "QA Lab Lead",
+        "description": "Gauge, month end"
+      },
+      {
+        "asset_id": "EDGE-010",
+        "status": "DUE_SOON",
+        "due": "2026-03-01",
+        "days_to_due": 0,
+        "grace_days": 0,
+        "grace_end": "2026-03-01",
+        "owner": "Production Lead",
+        "description": "Due today plus window"
+      }
+    ]
+  }
+}

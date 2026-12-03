@@ -1,0 +1,19 @@
+{
+  "name": "calibration-due-tracker-graphql",
+  "version": "0.1.0",
+  "description": "GraphQL port of calibration-due-tracker: calibration due dates, grace days, and register checks.",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/demo.js",
+    "serve": "node bin/serve.js --port 4000"
+  },
+  "dependencies": {
+    "graphql": "16.15.0"
+  }
+}

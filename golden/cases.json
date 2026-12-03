@@ -1,0 +1,14 @@
+[
+  {"name": "sample-check", "args": ["check", "--register", "register.csv", "--history", "history.csv", "--today", "2026-03-01", "--window", "30"]},
+  {"name": "sample-due", "args": ["due", "--register", "register.csv", "--history", "history.csv", "--today", "2026-03-01", "--window", "30"]},
+  {"name": "sample-due-nohist-w60", "args": ["due", "--register", "register.csv", "--today", "2026-06-15", "--window", "60"]},
+  {"name": "sample-check-nohist-w0", "args": ["check", "--register", "register.csv", "--today", "2026-03-01", "--window", "0"]},
+  {"name": "sample-schedule-month", "args": ["schedule", "--register", "register.csv", "--history", "history.csv", "--today", "2026-03-01", "--month", "2026-03"]},
+  {"name": "sample-schedule-range", "args": ["schedule", "--register", "register.csv", "--history", "history.csv", "--today", "2026-03-01", "--from", "2026-01-01", "--to", "2026-12-31"]},
+  {"name": "sample-due-clean", "args": ["due", "--register", "register.csv", "--today", "2025-01-01", "--window", "30"]},
+  {"name": "edge-check", "args": ["check", "--register", "edge-register.csv", "--history", "edge-history.csv", "--today", "2026-03-01", "--window", "30"]},
+  {"name": "edge-check-nohist", "args": ["check", "--register", "edge-register.csv", "--today", "2026-03-01", "--window", "30"]},
+  {"name": "edge-due", "args": ["due", "--register", "edge-register.csv", "--history", "edge-history.csv", "--today", "2026-03-01", "--window", "30"]},
+  {"name": "edge-schedule", "args": ["schedule", "--register", "edge-register.csv", "--today", "2026-03-01", "--from", "2026-02-01", "--to", "2026-09-30"]},
+  {"name": "demo", "args": ["demo"]}
+]

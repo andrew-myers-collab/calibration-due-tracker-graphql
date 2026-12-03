@@ -1,0 +1,8 @@
+mutation Import($register: String!, $history: String, $registerFile: String = "register.csv", $historyFile: String = "history.csv") {
+  importCsv(register: $register, history: $history, registerFile: $registerFile, historyFile: $historyFile) {
+    registerRows
+    historyRows
+    registerFile
+    historyFile
+  }
+}

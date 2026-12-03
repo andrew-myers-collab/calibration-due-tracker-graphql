@@ -1,0 +1,16 @@
+asset_id,description,location,owner,interval_months,grace_days,last_cal_date,last_result,certificate_ref,impact_ref,status
+EDGE-001,Leap day caliper,Lab A,QA Lab Lead,12,,2024-02-29,pass,CERT-EDGE-0001,,in_service
+EDGE-002,"Gauge, month end",Lab A,QA Lab Lead,6,5,2025-08-31,pass_adjusted,CERT-EDGE-0002,,in_service
+EDGE-003,No owner gauge,Lab B,,12,0,2025-05-01,pass,CERT-EDGE-0003,,in_service
+EDGE-004,Bad interval,Lab B,QA Lab Lead,61,0,2025-05-01,pass,CERT-EDGE-0004,,in_service
+EDGE-005,Bad day,Lab B,QA Lab Lead,12,0,2025-02-30,pass,CERT-EDGE-0005,,in_service
+
+EDGE-006,Grace too big,Lab B,QA Lab Lead,12,99,2025-05-01,maybe,CERT-EDGE-0006,,parked
+EDGE-007,Failed with impact,Line 1,Production Lead,12,0,2025-12-01,fail,CERT-EDGE-0007,IMPACT-EDGE-0001,in_service
+EDGE-008,Retired long ago,Store,QA Lab Lead,24,0,2023-01-15,pass,,,retired
+EDGE-009,Out of service failed,Store,Maintenance Lead,12,0,2024-01-15,fail,CERT-EDGE-0009,,out_of_service
+EDGE-010,Due today plus window,Line 2,Production Lead,1,0,2026-02-28,pass,CERT-EDGE-0010,,in_service
+EDGE-011,Grace last day,Line 2,Production Lead,1,15,2026-01-14,pass,CERT-EDGE-0011,,in_service
+,Missing id,Lab A,QA Lab Lead,12,0,2025-05-01,pass,CERT-EDGE-0012,,in_service
+EDGE-013,Year out of range,Lab A,QA Lab Lead,12,0,1899-12-31,pass,CERT-EDGE-0013,,in_service
+EDGE-014,Slash date,Lab A,QA Lab Lead,12,0,2025/05/01,pass,CERT-EDGE-0014,,in_service

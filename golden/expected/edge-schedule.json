@@ -1,0 +1,33 @@
+{
+  "exit_code": 0,
+  "output": {
+    "from": "2026-02-01",
+    "to": "2026-09-30",
+    "items": [
+      {
+        "asset_id": "EDGE-011",
+        "due": "2026-02-14",
+        "status": "IN_GRACE",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Grace last day"
+      },
+      {
+        "asset_id": "EDGE-002",
+        "due": "2026-02-28",
+        "status": "IN_GRACE",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Gauge, month end"
+      },
+      {
+        "asset_id": "EDGE-010",
+        "due": "2026-03-28",
+        "status": "OK",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Due today plus window"
+      }
+    ]
+  }
+}

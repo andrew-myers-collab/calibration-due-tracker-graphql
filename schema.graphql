@@ -1,0 +1,218 @@
+"""
+Calibration due tracker. The store holds one equipment register and an optional
+calibration history. Dates are strings in the form YYYY-MM-DD (years 1900 to 2100).
+Input problems (bad argument, unreadable store, missing CSV column) are GraphQL
+errors with extensions.code INPUT_ERROR. Rule findings CAL001 to CAL042 are data
+in the check report, because the original reports them and does not reject rows.
+"""
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+type Query {
+  "Run all checks on the register and the history in the store."
+  check(
+    "Date to use as today. Default: the --today option of the entry point."
+    today: String
+    "Days ahead that count as DUE_SOON. Must be 0 or more."
+    window: Int = 30
+  ): CheckReport!
+
+  "List the assets that are OVERDUE, IN_GRACE, or DUE_SOON."
+  due(
+    "Date to use as today. Default: the --today option of the entry point."
+    today: String
+    "Days ahead that count as DUE_SOON. Must be 0 or more."
+    window: Int = 30
+  ): DueReport!
+
+  "List the calibrations that fall due in a month or in a date range. Give month, or both from and to."
+  schedule(
+    "Date to use as today. Default: the --today option of the entry point."
+    today: String
+    "Month in the form YYYY-MM."
+    month: String
+    "First day of the range, inclusive."
+    from: String
+    "Last day of the range, inclusive."
+    to: String
+  ): ScheduleReport!
+}
+
+type Mutation {
+  "Replace the store with the synthetic sample register and history."
+  generateSample: SampleResult!
+
+  "Replace the store with a register and an optional history, given as CSV text."
+  importCsv(
+    "Register CSV text with a header row."
+    register: String!
+    "History CSV text with a header row. Omit it to store no history."
+    history: String
+    "File name to show in register findings."
+    registerFile: String = "register.csv"
+    "File name to show in history findings."
+    historyFile: String = "history.csv"
+  ): StoreInfo!
+}
+
+"Severity of a finding."
+enum Severity {
+  "The register needs a correction. The check exit code is 1."
+  ERROR
+  "The register needs a review."
+  WARN
+}
+
+"Due state of an in_service asset. The first match wins."
+enum DueState {
+  "Today is after the end of the grace period."
+  OVERDUE
+  "Today is after the due date, but not after the end of the grace period."
+  IN_GRACE
+  "The due date is 0 to window days from today."
+  DUE_SOON
+  "The due date is more than window days from today."
+  OK
+}
+
+"One rule result for one row."
+type Finding {
+  "File name of the row (register or history)."
+  file: String!
+  "1-based data row. The header is row 0."
+  row: Int!
+  "Rule ID, CAL001 to CAL042."
+  id: String!
+  "ERROR or WARN."
+  severity: Severity!
+  "Asset id of the row. Empty when the row has none."
+  assetId: String!
+  "Plain text explanation."
+  message: String!
+}
+
+"Result of all checks."
+type CheckReport {
+  "Date used as today."
+  today: String!
+  "Number of register rows."
+  checked: Int!
+  "Number of ERROR findings."
+  errors: Int!
+  "Number of WARN findings."
+  warnings: Int!
+  "Register findings in row order, then history findings."
+  findings: [Finding!]!
+  "Exit code of the original check command: 1 when there is an ERROR, else 0."
+  exitCode: Int!
+}
+
+"Number of valid, unique assets per state."
+type DueCounts {
+  "in_service assets that are OVERDUE."
+  overdue: Int!
+  "in_service assets that are IN_GRACE."
+  inGrace: Int!
+  "in_service assets that are DUE_SOON."
+  dueSoon: Int!
+  "in_service assets that are OK."
+  ok: Int!
+  "Assets with status out_of_service."
+  outOfService: Int!
+  "Assets with status retired."
+  retired: Int!
+}
+
+"One asset in the due report."
+type DueItem {
+  "Asset id."
+  assetId: String!
+  "OVERDUE, IN_GRACE, or DUE_SOON."
+  status: DueState!
+  "Computed due date: last calibration date plus interval_months."
+  due: String!
+  "Due date minus today, in days. Negative when the due date has passed."
+  daysToDue: Int!
+  "Grace days from the register. Blank is 0."
+  graceDays: Int!
+  "Due date plus grace days."
+  graceEnd: String!
+  "Owner from the register."
+  owner: String!
+  "Description from the register."
+  description: String!
+}
+
+"Assets that need attention, OVERDUE first, then IN_GRACE, then DUE_SOON, each by due date."
+type DueReport {
+  "Date used as today."
+  today: String!
+  "Window in days."
+  windowDays: Int!
+  "Counts of all valid, unique assets."
+  counts: DueCounts!
+  "Assets that are OVERDUE, IN_GRACE, or DUE_SOON."
+  items: [DueItem!]!
+  "Exit code of the original due command: 1 when an asset is OVERDUE, else 0."
+  exitCode: Int!
+}
+
+"One calibration in the schedule."
+type ScheduleItem {
+  "Asset id."
+  assetId: String!
+  "Computed due date."
+  due: String!
+  "Due state (window 0), or OUT_OF_SERVICE for an out_of_service asset."
+  status: String!
+  "Location from the register."
+  location: String!
+  "Owner from the register."
+  owner: String!
+  "Description from the register."
+  description: String!
+}
+
+"Calibrations of non-retired assets that fall due in the range, by due date."
+type ScheduleReport {
+  "First day of the range."
+  from: String!
+  "Last day of the range."
+  to: String!
+  "Calibrations in the range."
+  items: [ScheduleItem!]!
+  "Exit code of the original schedule command: always 0."
+  exitCode: Int!
+}
+
+"What the store holds after a write."
+type StoreInfo {
+  "Number of register rows."
+  registerRows: Int!
+  "Number of history rows, or null when the store has no history."
+  historyRows: Int
+  "File name shown in register findings."
+  registerFile: String!
+  "File name shown in history findings."
+  historyFile: String!
+}
+
+"Finding IDs that the sample must produce for one asset."
+type PlantedFindings {
+  "Asset id."
+  assetId: String!
+  "Rule IDs that the checks must report for this asset."
+  ids: [String!]!
+}
+
+"Result of generateSample."
+type SampleResult {
+  "What the store holds now."
+  store: StoreInfo!
+  "Expected finding IDs per asset. Assets not listed expect none."
+  planted: [PlantedFindings!]!
+  "Date the sample is built for."
+  sampleToday: String!
+}

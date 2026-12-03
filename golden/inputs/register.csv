@@ -1,0 +1,25 @@
+asset_id,description,location,owner,interval_months,grace_days,last_cal_date,last_result,certificate_ref,impact_ref,status,next_due_date
+DEMO-CAL-001,Digital caliper 150 mm,Lab A,QA Lab Lead,12,0,2025-03-15,pass,CERT-DEMO-0001,,in_service,2026-03-15
+DEMO-CAL-002,Micrometer 25 mm,Lab A,QA Lab Lead,12,0,2025-10-01,pass,CERT-DEMO-0002,,in_service,2026-10-01
+DEMO-CAL-003,Pressure gauge 10 bar,Line 2,Production Lead,6,0,2025-08-27,pass,CERT-DEMO-0003,,in_service,2026-02-27
+DEMO-CAL-004,Height gauge 300 mm,Lab A,QA Lab Lead,12,0,2024-12-01,pass,CERT-DEMO-0004,,in_service,2025-12-01
+DEMO-CAL-005,Torque wrench 50 Nm,Line 1,Maintenance Lead,12,10,2025-02-10,pass,CERT-DEMO-0005,,in_service,2026-02-10
+DEMO-CAL-006,Dial indicator 10 mm,Lab B,QA Lab Lead,6,0,2025-12-15,pass,CERT-DEMO-0006,,in_service,2026-06-15
+DEMO-CAL-007,Thermometer probe,Line 2,Production Lead,12,5,2025-07-01,pass,CERT-DEMO-0007,,in_service,2026-07-01
+DEMO-CAL-008,Bench scale 5 kg,Line 1,Production Lead,24,0,2025-01-10,pass,CERT-DEMO-0008,,in_service,
+DEMO-CAL-009,Pin gauge set,Lab B,Production Lead,12,10,2025-02-25,pass,CERT-DEMO-0009,,in_service,2026-02-25
+DEMO-CAL-010,Gauge block set,Lab A,QA Lab Lead,6,7,2025-08-31,pass,CERT-DEMO-0010,,in_service,2026-02-28
+DEMO-CAL-011,Hardness tester block,Lab B,QA Lab Lead,12,0,2025-11-20,pass,CERT-DEMO-0011,,in_service,2026-11-20
+DEMO-CAL-012,Surface plate 400 mm,Lab A,QA Lab Lead,12,0,2025-03-01,pass,CERT-DEMO-0012,,in_service,2026-03-01
+DEMO-CAL-013,Thread ring gauge,Line 2,Production Lead,6,0,2025-09-30,pass,CERT-DEMO-0013,,in_service,2026-03-30
+DEMO-CAL-014,Force gauge 20 N,Lab B,QA Lab Lead,12,0,2026-01-20,fail,CERT-DEMO-0014,,in_service,2027-01-20
+DEMO-CAL-015,Optical comparator,Lab A,QA Lab Lead,12,0,2026-01-22,fail,CERT-DEMO-0015,IMPACT-DEMO-0001,in_service,2027-01-22
+DEMO-CAL-016,Depth gauge 200 mm,Lab B,QA Lab Lead,12,0,2025-13-01,pass,CERT-DEMO-0016,,in_service,
+DEMO-CAL-017,Digital multimeter,Line 1,Maintenance Lead,12,0,2026-04-10,pass,CERT-DEMO-0017,,in_service,2027-04-10
+DEMO-CAL-018,Spare pressure gauge,Store,Maintenance Lead,12,0,2024-06-01,pass,CERT-DEMO-0018,,out_of_service,2025-06-01
+DEMO-CAL-019,Spare caliper 300 mm,Store,Maintenance Lead,12,0,2024-09-01,pass,CERT-DEMO-0019,,out_of_service,2025-09-01
+DEMO-CAL-020,Old height gauge,Store,QA Lab Lead,12,0,2025-12-01,pass,CERT-DEMO-0020,,retired,2026-12-01
+DEMO-CAL-021,Humidity meter,Lab B,QA Lab Lead,12,0,2025-11-05,pass,,,in_service,2026-11-05
+DEMO-CAL-022,Torque screwdriver,Line 1,Maintenance Lead,12,0,2025-10-10,pass,CERT-DEMO-0022,,in_service,2026-11-10
+DEMO-CAL-023,Old micrometer 50 mm,Store,QA Lab Lead,12,0,2023-01-01,pass,CERT-DEMO-0023,,retired,2024-01-01
+DEMO-CAL-007,Thermometer probe,Line 2,Production Lead,12,5,2025-07-01,pass,CERT-DEMO-0007,,in_service,2026-07-01

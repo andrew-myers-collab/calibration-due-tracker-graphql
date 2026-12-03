@@ -1,0 +1,7 @@
+mutation GenerateSample {
+  generateSample {
+    store { registerRows historyRows registerFile historyFile }
+    planted { assetId ids }
+    sampleToday
+  }
+}

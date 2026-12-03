@@ -1,0 +1,33 @@
+{
+  "exit_code": 0,
+  "output": {
+    "from": "2026-03-01",
+    "to": "2026-03-31",
+    "items": [
+      {
+        "asset_id": "DEMO-CAL-012",
+        "due": "2026-03-01",
+        "status": "DUE_SOON",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Surface plate 400 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-001",
+        "due": "2026-03-15",
+        "status": "OK",
+        "location": "Lab A",
+        "owner": "QA Lab Lead",
+        "description": "Digital caliper 150 mm"
+      },
+      {
+        "asset_id": "DEMO-CAL-013",
+        "due": "2026-03-30",
+        "status": "OK",
+        "location": "Line 2",
+        "owner": "Production Lead",
+        "description": "Thread ring gauge"
+      }
+    ]
+  }
+}

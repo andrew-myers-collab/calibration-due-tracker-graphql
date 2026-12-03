@@ -1,0 +1,12 @@
+# The JSON part of the original demo: check and due with window 30.
+query Demo($today: String!) {
+  check(today: $today, window: 30) {
+    today checked errors warnings
+    findings { file row id severity assetId message }
+  }
+  due(today: $today, window: 30) {
+    today windowDays
+    counts { overdue inGrace dueSoon ok outOfService retired }
+    items { assetId status due daysToDue graceDays graceEnd owner description }
+  }
+}

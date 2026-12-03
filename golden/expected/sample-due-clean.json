@@ -1,0 +1,16 @@
+{
+  "exit_code": 0,
+  "output": {
+    "today": "2025-01-01",
+    "window_days": 30,
+    "counts": {
+      "OVERDUE": 0,
+      "IN_GRACE": 0,
+      "DUE_SOON": 0,
+      "OK": 18,
+      "out_of_service": 2,
+      "retired": 2
+    },
+    "items": []
+  }
+}

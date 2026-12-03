@@ -1,0 +1,749 @@
+{
+  "sampleToday": "2026-03-01",
+  "registerFile": "register.csv",
+  "historyFile": "history.csv",
+  "register": [
+    {
+      "asset_id": "DEMO-CAL-001",
+      "description": "Digital caliper 150 mm",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-03-15",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0001",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-03-15"
+    },
+    {
+      "asset_id": "DEMO-CAL-002",
+      "description": "Micrometer 25 mm",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-10-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0002",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-10-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-003",
+      "description": "Pressure gauge 10 bar",
+      "location": "Line 2",
+      "owner": "Production Lead",
+      "interval_months": "6",
+      "grace_days": "0",
+      "last_cal_date": "2025-08-27",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0003",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-02-27"
+    },
+    {
+      "asset_id": "DEMO-CAL-004",
+      "description": "Height gauge 300 mm",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2024-12-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0004",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2025-12-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-005",
+      "description": "Torque wrench 50 Nm",
+      "location": "Line 1",
+      "owner": "Maintenance Lead",
+      "interval_months": "12",
+      "grace_days": "10",
+      "last_cal_date": "2025-02-10",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0005",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-02-10"
+    },
+    {
+      "asset_id": "DEMO-CAL-006",
+      "description": "Dial indicator 10 mm",
+      "location": "Lab B",
+      "owner": "QA Lab Lead",
+      "interval_months": "6",
+      "grace_days": "0",
+      "last_cal_date": "2025-12-15",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0006",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-06-15"
+    },
+    {
+      "asset_id": "DEMO-CAL-007",
+      "description": "Thermometer probe",
+      "location": "Line 2",
+      "owner": "Production Lead",
+      "interval_months": "12",
+      "grace_days": "5",
+      "last_cal_date": "2025-07-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0007",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-07-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-008",
+      "description": "Bench scale 5 kg",
+      "location": "Line 1",
+      "owner": "Production Lead",
+      "interval_months": "24",
+      "grace_days": "0",
+      "last_cal_date": "2025-01-10",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0008",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": ""
+    },
+    {
+      "asset_id": "DEMO-CAL-009",
+      "description": "Pin gauge set",
+      "location": "Lab B",
+      "owner": "Production Lead",
+      "interval_months": "12",
+      "grace_days": "10",
+      "last_cal_date": "2025-02-25",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0009",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-02-25"
+    },
+    {
+      "asset_id": "DEMO-CAL-010",
+      "description": "Gauge block set",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "6",
+      "grace_days": "7",
+      "last_cal_date": "2025-08-31",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0010",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-02-28"
+    },
+    {
+      "asset_id": "DEMO-CAL-011",
+      "description": "Hardness tester block",
+      "location": "Lab B",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-11-20",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0011",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-11-20"
+    },
+    {
+      "asset_id": "DEMO-CAL-012",
+      "description": "Surface plate 400 mm",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-03-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0012",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-03-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-013",
+      "description": "Thread ring gauge",
+      "location": "Line 2",
+      "owner": "Production Lead",
+      "interval_months": "6",
+      "grace_days": "0",
+      "last_cal_date": "2025-09-30",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0013",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-03-30"
+    },
+    {
+      "asset_id": "DEMO-CAL-014",
+      "description": "Force gauge 20 N",
+      "location": "Lab B",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2026-01-20",
+      "last_result": "fail",
+      "certificate_ref": "CERT-DEMO-0014",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2027-01-20"
+    },
+    {
+      "asset_id": "DEMO-CAL-015",
+      "description": "Optical comparator",
+      "location": "Lab A",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2026-01-22",
+      "last_result": "fail",
+      "certificate_ref": "CERT-DEMO-0015",
+      "impact_ref": "IMPACT-DEMO-0001",
+      "status": "in_service",
+      "next_due_date": "2027-01-22"
+    },
+    {
+      "asset_id": "DEMO-CAL-016",
+      "description": "Depth gauge 200 mm",
+      "location": "Lab B",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-13-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0016",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": ""
+    },
+    {
+      "asset_id": "DEMO-CAL-017",
+      "description": "Digital multimeter",
+      "location": "Line 1",
+      "owner": "Maintenance Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2026-04-10",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0017",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2027-04-10"
+    },
+    {
+      "asset_id": "DEMO-CAL-018",
+      "description": "Spare pressure gauge",
+      "location": "Store",
+      "owner": "Maintenance Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2024-06-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0018",
+      "impact_ref": "",
+      "status": "out_of_service",
+      "next_due_date": "2025-06-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-019",
+      "description": "Spare caliper 300 mm",
+      "location": "Store",
+      "owner": "Maintenance Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2024-09-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0019",
+      "impact_ref": "",
+      "status": "out_of_service",
+      "next_due_date": "2025-09-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-020",
+      "description": "Old height gauge",
+      "location": "Store",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-12-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0020",
+      "impact_ref": "",
+      "status": "retired",
+      "next_due_date": "2026-12-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-021",
+      "description": "Humidity meter",
+      "location": "Lab B",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-11-05",
+      "last_result": "pass",
+      "certificate_ref": "",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-11-05"
+    },
+    {
+      "asset_id": "DEMO-CAL-022",
+      "description": "Torque screwdriver",
+      "location": "Line 1",
+      "owner": "Maintenance Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2025-10-10",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0022",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-11-10"
+    },
+    {
+      "asset_id": "DEMO-CAL-023",
+      "description": "Old micrometer 50 mm",
+      "location": "Store",
+      "owner": "QA Lab Lead",
+      "interval_months": "12",
+      "grace_days": "0",
+      "last_cal_date": "2023-01-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0023",
+      "impact_ref": "",
+      "status": "retired",
+      "next_due_date": "2024-01-01"
+    },
+    {
+      "asset_id": "DEMO-CAL-007",
+      "description": "Thermometer probe",
+      "location": "Line 2",
+      "owner": "Production Lead",
+      "interval_months": "12",
+      "grace_days": "5",
+      "last_cal_date": "2025-07-01",
+      "last_result": "pass",
+      "certificate_ref": "CERT-DEMO-0007",
+      "impact_ref": "",
+      "status": "in_service",
+      "next_due_date": "2026-07-01"
+    }
+  ],
+  "history": [
+    {
+      "asset_id": "DEMO-CAL-001",
+      "cal_date": "2025-03-15",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0001"
+    },
+    {
+      "asset_id": "DEMO-CAL-001",
+      "cal_date": "2024-03-15",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0001-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-001",
+      "cal_date": "2023-03-15",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0001-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-002",
+      "cal_date": "2025-10-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0002"
+    },
+    {
+      "asset_id": "DEMO-CAL-002",
+      "cal_date": "2024-10-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0002-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-003",
+      "cal_date": "2025-08-27",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0003"
+    },
+    {
+      "asset_id": "DEMO-CAL-003",
+      "cal_date": "2025-02-27",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0003-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-003",
+      "cal_date": "2024-08-27",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0003-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-004",
+      "cal_date": "2024-12-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0004"
+    },
+    {
+      "asset_id": "DEMO-CAL-004",
+      "cal_date": "2023-12-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0004-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-005",
+      "cal_date": "2025-02-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0005"
+    },
+    {
+      "asset_id": "DEMO-CAL-005",
+      "cal_date": "2024-02-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0005-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-005",
+      "cal_date": "2023-02-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0005-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-006",
+      "cal_date": "2025-12-15",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0006"
+    },
+    {
+      "asset_id": "DEMO-CAL-006",
+      "cal_date": "2025-06-15",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0006-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-007",
+      "cal_date": "2025-07-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0007"
+    },
+    {
+      "asset_id": "DEMO-CAL-007",
+      "cal_date": "2024-07-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0007-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-007",
+      "cal_date": "2023-07-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0007-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-008",
+      "cal_date": "2025-04-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0008"
+    },
+    {
+      "asset_id": "DEMO-CAL-008",
+      "cal_date": "2025-01-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0008-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-008",
+      "cal_date": "2022-12-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0008-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-009",
+      "cal_date": "2025-02-25",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0009"
+    },
+    {
+      "asset_id": "DEMO-CAL-009",
+      "cal_date": "2024-02-25",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0009-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-009",
+      "cal_date": "2023-02-25",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0009-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-010",
+      "cal_date": "2025-08-31",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0010"
+    },
+    {
+      "asset_id": "DEMO-CAL-010",
+      "cal_date": "2025-02-28",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0010-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-012",
+      "cal_date": "2025-03-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0012"
+    },
+    {
+      "asset_id": "DEMO-CAL-012",
+      "cal_date": "2024-03-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0012-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-013",
+      "cal_date": "2025-09-30",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0013"
+    },
+    {
+      "asset_id": "DEMO-CAL-013",
+      "cal_date": "2025-03-30",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0013-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-013",
+      "cal_date": "2024-09-30",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0013-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-014",
+      "cal_date": "2026-01-20",
+      "result": "fail",
+      "certificate_ref": "CERT-DEMO-0014"
+    },
+    {
+      "asset_id": "DEMO-CAL-014",
+      "cal_date": "2025-01-20",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0014-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-015",
+      "cal_date": "2026-01-22",
+      "result": "fail",
+      "certificate_ref": "CERT-DEMO-0015"
+    },
+    {
+      "asset_id": "DEMO-CAL-015",
+      "cal_date": "2025-01-22",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0015-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-015",
+      "cal_date": "2024-01-22",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0015-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-016",
+      "cal_date": "2025-06-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0016"
+    },
+    {
+      "asset_id": "DEMO-CAL-016",
+      "cal_date": "2024-06-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0016-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-017",
+      "cal_date": "2026-04-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0017"
+    },
+    {
+      "asset_id": "DEMO-CAL-017",
+      "cal_date": "2025-04-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0017-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-017",
+      "cal_date": "2024-04-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0017-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-018",
+      "cal_date": "2024-06-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0018"
+    },
+    {
+      "asset_id": "DEMO-CAL-018",
+      "cal_date": "2023-06-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0018-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-019",
+      "cal_date": "2024-09-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0019"
+    },
+    {
+      "asset_id": "DEMO-CAL-019",
+      "cal_date": "2023-09-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0019-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-019",
+      "cal_date": "2022-09-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0019-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-020",
+      "cal_date": "2025-12-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0020"
+    },
+    {
+      "asset_id": "DEMO-CAL-020",
+      "cal_date": "2024-12-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0020-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-021",
+      "cal_date": "2025-11-05",
+      "result": "pass",
+      "certificate_ref": ""
+    },
+    {
+      "asset_id": "DEMO-CAL-021",
+      "cal_date": "2024-11-05",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0000-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-021",
+      "cal_date": "2023-11-05",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0000-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-022",
+      "cal_date": "2025-10-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0022"
+    },
+    {
+      "asset_id": "DEMO-CAL-022",
+      "cal_date": "2024-10-10",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0022-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-023",
+      "cal_date": "2023-01-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0023"
+    },
+    {
+      "asset_id": "DEMO-CAL-023",
+      "cal_date": "2022-01-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0023-P1"
+    },
+    {
+      "asset_id": "DEMO-CAL-023",
+      "cal_date": "2021-01-01",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0023-P2"
+    },
+    {
+      "asset_id": "DEMO-CAL-099",
+      "cal_date": "2025-05-05",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0099"
+    },
+    {
+      "asset_id": "DEMO-CAL-099",
+      "cal_date": "2024-05-05",
+      "result": "pass",
+      "certificate_ref": "CERT-DEMO-0098"
+    }
+  ],
+  "planted": {
+    "DEMO-CAL-001": [
+      "CAL012"
+    ],
+    "DEMO-CAL-003": [
+      "CAL010"
+    ],
+    "DEMO-CAL-004": [
+      "CAL010"
+    ],
+    "DEMO-CAL-005": [
+      "CAL010"
+    ],
+    "DEMO-CAL-007": [
+      "CAL003"
+    ],
+    "DEMO-CAL-008": [
+      "CAL041"
+    ],
+    "DEMO-CAL-009": [
+      "CAL011"
+    ],
+    "DEMO-CAL-010": [
+      "CAL011"
+    ],
+    "DEMO-CAL-011": [
+      "CAL040"
+    ],
+    "DEMO-CAL-012": [
+      "CAL012"
+    ],
+    "DEMO-CAL-013": [
+      "CAL012"
+    ],
+    "DEMO-CAL-014": [
+      "CAL020"
+    ],
+    "DEMO-CAL-016": [
+      "CAL002"
+    ],
+    "DEMO-CAL-017": [
+      "CAL004"
+    ],
+    "DEMO-CAL-020": [
+      "CAL030"
+    ],
+    "DEMO-CAL-021": [
+      "CAL021"
+    ],
+    "DEMO-CAL-022": [
+      "CAL013"
+    ],
+    "DEMO-CAL-099": [
+      "CAL042"
+    ]
+  }
+}

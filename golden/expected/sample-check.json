@@ -1,0 +1,155 @@
+{
+  "exit_code": 1,
+  "output": {
+    "today": "2026-03-01",
+    "checked": 24,
+    "errors": 10,
+    "warnings": 8,
+    "findings": [
+      {
+        "file": "register.csv",
+        "row": 1,
+        "id": "CAL012",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-001",
+        "message": "DUE_SOON: due 2026-03-15 in 14 days"
+      },
+      {
+        "file": "register.csv",
+        "row": 3,
+        "id": "CAL010",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-003",
+        "message": "OVERDUE: due 2026-02-27, grace ended 2026-02-27"
+      },
+      {
+        "file": "register.csv",
+        "row": 4,
+        "id": "CAL010",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-004",
+        "message": "OVERDUE: due 2025-12-01, grace ended 2025-12-01"
+      },
+      {
+        "file": "register.csv",
+        "row": 5,
+        "id": "CAL010",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-005",
+        "message": "OVERDUE: due 2026-02-10, grace ended 2026-02-20"
+      },
+      {
+        "file": "register.csv",
+        "row": 8,
+        "id": "CAL041",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-008",
+        "message": "register last_cal_date 2025-01-10 differs from latest history date 2025-04-10"
+      },
+      {
+        "file": "register.csv",
+        "row": 9,
+        "id": "CAL011",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-009",
+        "message": "IN_GRACE: due 2026-02-25, grace ends 2026-03-07"
+      },
+      {
+        "file": "register.csv",
+        "row": 10,
+        "id": "CAL011",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-010",
+        "message": "IN_GRACE: due 2026-02-28, grace ends 2026-03-07"
+      },
+      {
+        "file": "register.csv",
+        "row": 11,
+        "id": "CAL040",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-011",
+        "message": "no history row for this asset"
+      },
+      {
+        "file": "register.csv",
+        "row": 12,
+        "id": "CAL012",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-012",
+        "message": "DUE_SOON: due 2026-03-01 in 0 days"
+      },
+      {
+        "file": "register.csv",
+        "row": 13,
+        "id": "CAL012",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-013",
+        "message": "DUE_SOON: due 2026-03-30 in 29 days"
+      },
+      {
+        "file": "register.csv",
+        "row": 14,
+        "id": "CAL020",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-014",
+        "message": "failed calibration, asset in service, impact_ref is empty"
+      },
+      {
+        "file": "register.csv",
+        "row": 16,
+        "id": "CAL002",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-016",
+        "message": "last_cal_date: month must be in 1..12, not 13"
+      },
+      {
+        "file": "register.csv",
+        "row": 17,
+        "id": "CAL004",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-017",
+        "message": "last_cal_date 2026-04-10 is after today 2026-03-01"
+      },
+      {
+        "file": "register.csv",
+        "row": 20,
+        "id": "CAL030",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-020",
+        "message": "retired, but last calibrated 2025-12-01 within the last 12 months; confirm intent"
+      },
+      {
+        "file": "register.csv",
+        "row": 21,
+        "id": "CAL021",
+        "severity": "WARN",
+        "asset_id": "DEMO-CAL-021",
+        "message": "certificate_ref is empty"
+      },
+      {
+        "file": "register.csv",
+        "row": 22,
+        "id": "CAL013",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-022",
+        "message": "next_due_date 2026-11-10 differs from computed 2026-10-10"
+      },
+      {
+        "file": "register.csv",
+        "row": 24,
+        "id": "CAL003",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-007",
+        "message": "duplicate asset_id"
+      },
+      {
+        "file": "history.csv",
+        "row": 57,
+        "id": "CAL042",
+        "severity": "ERROR",
+        "asset_id": "DEMO-CAL-099",
+        "message": "history row for an asset_id that is not in the register"
+      }
+    ]
+  }
+}
