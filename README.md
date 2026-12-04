@@ -108,3 +108,7 @@ Calibration due (window 30 days, today 2026-03-01)
 - The HTTP server has no authentication. It binds 127.0.0.1 only and is for local use.
 
 All data in this repository is synthetic. Asset ids, certificates, and roles are fake.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
